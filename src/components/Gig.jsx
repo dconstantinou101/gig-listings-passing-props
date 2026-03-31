@@ -1,5 +1,5 @@
 import "./gig.css";
-const Gig = () => {
+const Gig = (props) => {
   return (
     <div className="gig-card">
       
@@ -10,10 +10,10 @@ const Gig = () => {
         alt="Band performing live"
       />
       <div className="gig-card-content">
-         <h3>Fleetfoxes</h3>
-        <p>Myconos Tour</p>
-        <p className="gig-date">2026-03-24 at 19:30</p>
-        <p className="gig-location">Birmingham NEC</p>
+         <h3>{props.name}</h3>
+        <p>{props.description}</p>
+        <p className="gig-date">{props.date} at {props.time}</p>
+        <p className="gig-location">{props.location}</p>
 
       </div>
        
