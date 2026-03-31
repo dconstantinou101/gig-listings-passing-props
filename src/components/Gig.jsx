@@ -11,9 +11,9 @@ const Gig = () => {
       />
       <div className="gig-card-content">
          <h3>Fleetfoxes</h3>
-        <p>Gig Description</p>
-        <p className="gig-date">Time and date</p>
-        <p className="gig-location">Event location</p>
+        <p>Myconos Tour</p>
+        <p className="gig-date">2026-03-24 at 19:30</p>
+        <p className="gig-location">Birmingham NEC</p>
 
       </div>
        

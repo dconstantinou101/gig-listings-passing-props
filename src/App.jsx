@@ -6,7 +6,7 @@ import "./App.css";
 function App() {
   return (
     <>
-      <Hello name="World" />
+      <Hello name="Gig Listings" />
       <img className="logo" src={makersLogo}></img>
       <Gig/>
     </>
