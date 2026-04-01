@@ -1,5 +1,15 @@
 import "./gig.css";
+import { useState } from "react"
+import { FaStar, FaRegStar } from "react-icons/fa";
 const Gig = (props) => {
+  const [isFavourited, setIsFavourited] = useState(false);
+
+  const handleFavouriteClick = () => {
+    setIsFavourited((!isFavourited));
+    console.log(isFavourited)
+  };
+
+
   return (
     <div className="gig-card">
       
@@ -14,6 +24,7 @@ const Gig = (props) => {
         <p>{props.description}</p>
         <p className="gig-date">{props.date} at {props.time}</p>
         <p className="gig-location">{props.location}</p>
+        <button onClick={handleFavouriteClick}>{isFavourited? <FaStar color="gold"/> : <FaRegStar />}</button>
 
       </div>
        
