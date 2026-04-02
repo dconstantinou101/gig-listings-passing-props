@@ -1,13 +1,20 @@
+// @ts-nocheck
 import "./gig.css";
 import { useState } from "react"
 import { FaStar, FaRegStar } from "react-icons/fa";
-const Gig = (props) => {
-  const [isFavourited, setIsFavourited] = useState(false);
+const Gig = ({
+      id,
+      image,
+      name,
+      description,
+      date,
+      location,
+      isFavourited,
+      onToggleFavourites,
 
-  const handleFavouriteClick = () => {
-    setIsFavourited((!isFavourited));
-    console.log(isFavourited)
-  };
+}) => {
+ 
+  
 
 
   return (
@@ -16,15 +23,17 @@ const Gig = (props) => {
 
       <img
         className="logo"
-        src={props.image}
+        src={image}
         alt="Band performing live"
       />
       <div className="gig-card-content">
-         <h3>{props.name}</h3>
-        <p>{props.description}</p>
-        <p className="gig-date">{props.date}</p>
-        <p className="gig-location">{props.location}</p>
-        <button onClick={handleFavouriteClick}>{isFavourited? <FaStar color="gold"/> : <FaRegStar />}</button>
+         <h3>{name}</h3>
+        <p>{description}</p>
+        <p className="gig-date">{date}</p>
+        <p className="gig-location">{location}</p>
+        <button onClick={()=>onToggleFavourites(id)}>
+          {isFavourited? <FaStar color="gold"/> : <FaRegStar />}
+        </button>
 
       </div>
        
